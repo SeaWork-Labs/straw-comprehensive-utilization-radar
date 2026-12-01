@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "秸秆综合利用招投标商机雷达"
+display_name_en: "Straw Comprehensive Utilization Tender Radar"
+short_description: "秸秆收储运与多路径利用项目招中标快查，核验原料、工艺产能、环保安全、交付运营和金额口径"
+description: "查询农作物秸秆打捆离田、收储运、还田及肥料化、饲料化、能源化、基料化、原料化和炭化利用项目、设备与服务招中标线索。默认全国近30天第1页，按需核验秸秆种类与来源、收储半径、季节规模、含水杂质、预处理、利用路线、产能产品、环保安全、工程设备、运营验收和金额口径；区分设备采购、工程建设、收储作业、运营服务、技术服务及秸秆或资源化产品采购，不把纯禁烧巡查、其他农业废弃物、林业剩余物、一般生物质或单纯秸秆购销默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $straw-comprehensive-utilization-radar 查询秸秆综合利用招投标商机，默认全国近30天第1页，并按需核验收储运、利用路线、工程设备、环保绩效和金额口径。"
+examples_zh:
+- "查询黑龙江近30天秸秆综合利用招投标商机，先展示第1页，并按打捆离田、收储运、还田、肥料化、饲料化、能源化和原料化分类。"
+- "核验我提供的秸秆综合利用项目公告，整理秸秆种类与来源、收储半径、含水杂质、预处理、利用路线、处理能力、产品去向、环保安全、验收和价格口径。"
+- "分析秸秆综合利用招中标情况，未指定时间时默认近6个月，区分设备采购、工程建设、收储作业、运营服务、技术服务和产品采购，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find straw comprehensive utilization tender opportunities in Heilongjiang from the past 30 days, starting with page one and grouping baling or field removal, collection and storage, field return, fertilizer, feed, energy, and material use."
+- "Check my straw utilization notice for stated straw type and source, collection radius, moisture and impurities, pretreatment, utilization route, capacity, product destination, environmental and safety controls, acceptance, and price basis."
+- "Analyze tenders and awards for straw comprehensive utilization, defaulting to the past six calendar months when unspecified, separating equipment, construction, collection operations, operations services, technical services, and product procurement while disclosing coverage and amount-comparability limits."
+interface:
+  display_name: "秸秆综合利用招投标商机雷达"
+  short_description: "秸秆收储运与多路径利用项目招中标快查，核验原料、工艺产能、环保安全、交付运营和金额口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $straw-comprehensive-utilization-radar 查询秸秆综合利用招投标商机，默认全国近30天第1页，并按需核验收储运、利用路线、工程设备、环保绩效和金额口径。"
